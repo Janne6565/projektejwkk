@@ -10,7 +10,7 @@ const ActivityChart = (props: { year?: number }) => {
   const groupedWeeks = useMemo(() => groupByWeek(dates), [dates]);
 
   return (
-    <div className={'bg-gray-600 flex'} id={'weeks'}>
+    <div className={'bg-gray-600 flex w-[80vw] overflow-x-scroll'} id={'weeks'}>
       {groupedWeeks.map((week, index) => (
         <div key={index} className={'flex flex-col'}>
           {week.map((date) => (

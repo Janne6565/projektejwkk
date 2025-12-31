@@ -1,7 +1,11 @@
-import { ComponentExample } from "@/components/component-example";
+import ActivityChart from '@/components/features/activity-chart/ActivityChart/ActivityChart.tsx';
 
 export function App() {
-return <ComponentExample />;
+  return (
+    <div className="flex justify-center items-center w-screen">
+      <ActivityChart />
+    </div>
+  );
 }
 
 export default App;
