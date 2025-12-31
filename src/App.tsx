@@ -1,8 +1,7 @@
-import './App.css';
-import ActivityChart from "@/components/features/activity-chart/ActivityChart/ActivityChart.tsx";
+import { ComponentExample } from "@/components/component-example";
 
-function App() {
-  return <ActivityChart/>;
+export function App() {
+return <ComponentExample />;
 }
 
 export default App;
